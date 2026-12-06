@@ -4,8 +4,6 @@
 
 ![Versão](https://img.shields.io/badge/vers%C3%A3o-3.0-0f766e) ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB) ![Agentes](https://img.shields.io/badge/agentes-23-334155) ![Status](https://img.shields.io/badge/status-valida%C3%A7%C3%A3o%20local-yellow)
 
-> **Estado do projeto:** versão 3.0 com motor executável e testes locais. A importação e a colaboração ponta a ponta no OpenBot ainda precisam ser validadas. Não é uma versão certificada para produção.
-
 ## O que é o projeto?
 
 O OpenBot Spec Kit integra a metodologia do [GitHub Spec Kit](https://github.com/github/spec-kit) ao ambiente multiagente do [OpenBot (Nightly Labs)](https://github.com/nightly-labs/openbot). A proposta é permitir que uma pessoa descreva o software que deseja construir e acompanhe uma equipe especializada por meio de um único interlocutor: o **Orquestrador**.
