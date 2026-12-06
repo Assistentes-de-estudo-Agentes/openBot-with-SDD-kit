@@ -1,0 +1,116 @@
+{
+  "version": 2,
+  "thresholds": {
+    "line": 80,
+    "branch": 70,
+    "mutation": 70
+  },
+  "stages": {
+    "unit": {
+      "applicable": true,
+      "argv": [
+        "python",
+        "-m",
+        "pytest",
+        "tests/unit",
+        "--junitxml={report}"
+      ],
+      "kind": "junit",
+      "report": "junit.xml",
+      "timeout_seconds": 300,
+      "criteria": "Todos os casos previstos passam, sem skips; revisar escopo e casos negativos."
+    },
+    "acceptance": {
+      "applicable": true,
+      "argv": [
+        "python",
+        "-m",
+        "pytest",
+        "tests/acceptance",
+        "--junitxml={report}"
+      ],
+      "kind": "junit",
+      "report": "junit.xml",
+      "timeout_seconds": 300,
+      "criteria": "Todos os casos previstos passam, sem skips; revisar escopo e casos negativos."
+    },
+    "regression": {
+      "applicable": true,
+      "argv": [
+        "python",
+        "-m",
+        "pytest",
+        "tests/regression",
+        "--junitxml={report}"
+      ],
+      "kind": "junit",
+      "report": "junit.xml",
+      "timeout_seconds": 300,
+      "criteria": "Todos os casos previstos passam, sem skips; revisar escopo e casos negativos."
+    },
+    "coverage": {
+      "applicable": true,
+      "argv": [
+        "python",
+        "scripts/quality_coverage.py",
+        "{report}"
+      ],
+      "kind": "coverage",
+      "report": "coverage.json",
+      "timeout_seconds": 300,
+      "criteria": "Executar cobertura real de toda a aplicação e medir branches."
+    },
+    "mutation": {
+      "applicable": true,
+      "argv": [
+        "python",
+        "scripts/quality_mutation.py",
+        "{report}"
+      ],
+      "kind": "mutation",
+      "report": "mutation.json",
+      "timeout_seconds": 1800,
+      "criteria": "Executar motor de mutação real e exportar schema Stryker completo."
+    },
+    "security": {
+      "applicable": true,
+      "argv": [
+        "python",
+        "scripts/quality_security.py"
+      ],
+      "kind": "exit",
+      "timeout_seconds": 300,
+      "criteria": "Scanner real e testes defensivos; falhar em HIGH ou CRITICAL."
+    },
+    "build": {
+      "applicable": true,
+      "argv": [
+        "python",
+        "scripts/quality_build.py"
+      ],
+      "kind": "exit",
+      "timeout_seconds": 300,
+      "criteria": "Build real ou validação de empacotamento da stack."
+    },
+    "e2e": {
+      "applicable": false,
+      "reason": "EXEMPLO: substituir por justificativa específica aprovada ou configurar etapa real."
+    },
+    "performance": {
+      "applicable": false,
+      "reason": "EXEMPLO: substituir por justificativa específica aprovada ou configurar etapa real."
+    },
+    "red_team": {
+      "applicable": false,
+      "reason": "EXEMPLO: substituir por justificativa específica aprovada ou configurar etapa real."
+    },
+    "database": {
+      "applicable": false,
+      "reason": "EXEMPLO: substituir por justificativa específica aprovada ou configurar etapa real."
+    },
+    "accessibility": {
+      "applicable": false,
+      "reason": "EXEMPLO: substituir por justificativa específica aprovada ou configurar etapa real."
+    }
+  }
+}

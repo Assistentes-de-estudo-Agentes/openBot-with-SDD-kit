@@ -1,0 +1,52 @@
+{
+  "requirements": [
+    {
+      "id": "FR-001",
+      "code": [
+        "src/example.py"
+      ],
+      "tests": [
+        {
+          "stage": "unit",
+          "id": "tests.unit.test_example::test_rule"
+        },
+        {
+          "stage": "acceptance",
+          "id": "tests.acceptance.test_example::test_scenario"
+        }
+      ],
+      "bdd": {
+        "file": "tests/features/example.feature",
+        "scenario": "Aplicar regra"
+      },
+      "tdd": {
+        "red": "RED_ID_REAL",
+        "green": "GREEN_ID_REAL"
+      }
+    },
+    {
+      "id": "US-1",
+      "code": [
+        "src/example.py"
+      ],
+      "tests": [
+        {
+          "stage": "acceptance",
+          "id": "tests.acceptance.test_example::test_scenario"
+        }
+      ]
+    },
+    {
+      "id": "SC-001",
+      "code": [
+        "src/example.py"
+      ],
+      "tests": [
+        {
+          "stage": "regression",
+          "id": "tests.regression.test_example::test_rule"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "role": "test_audit",
+  "run_id": "RUN_ID_REAL",
+  "snapshot": "SHA_SNAPSHOT_REAL",
+  "run_sha256": "SHA_RUN_JSON_REAL",
+  "status": "FAIL",
+  "summary": "Exemplo: substitua por conclusão concreta com evidências; nunca copie como aprovação.",
+  "findings": [
+    {
+      "severity": "HIGH",
+      "description": "Exemplo de achado a substituir ou remover somente após análise real."
+    }
+  ],
+  "evidence": [
+    {
+      "file": "mutation/result.json",
+      "sha256": "SHA_REAL"
+    }
+  ]
+}

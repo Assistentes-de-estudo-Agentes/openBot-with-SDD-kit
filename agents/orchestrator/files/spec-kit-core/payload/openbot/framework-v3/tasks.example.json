@@ -1,0 +1,1 @@
+{"tasks":[{"id":"T001","agent":"backend","depends_on":[],"writes":["src/api"]},{"id":"T002","agent":"frontend","depends_on":[],"writes":["src/ui"]},{"id":"T003","agent":"qa","depends_on":["T001","T002"],"writes":["tests"]}]}
